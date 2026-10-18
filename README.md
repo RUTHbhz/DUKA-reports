@@ -1,6 +1,6 @@
-# Bakery Order Receipt
+# DUKA reports
 
-A small JavaScript program for Sweet Crumbs Bakery that calculates a customer's order total and prints a receipt in the browser Console.
+A small JavaScript program for Duka ya Mama Neema Bakery in Goma, DR Congo that calculates a customer's order total and prints a receipt in the browser Console.
 
 ## How to run
 1. Open `index.html` in a browser.

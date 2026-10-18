@@ -1,11 +1,11 @@
 // Order information
-const businessName = "Sweet Crumbs Bakery";
-const customerName = "Maya Cohen";
-const productName = "Chocolate Croissant";
-const unitPrice = 12.5;
-const quantity = 6;
+const businessName = "Duka ya Mama Neema Bakery, Goma";
+const customerName = "Amani Mukendi";
+const productName = "Mandazi";
+const unitPrice = 0.5;
+const quantity = 24;
 const discountPercent = 10;
-const deliveryFee = 15;
+const deliveryFee = 2;
 
 // Calculations
 const subtotal = unitPrice * quantity;
